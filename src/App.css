@@ -1,0 +1,17 @@
+/* App.css */
+/* Specific styling overrides for the App component */
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+/* Ensure range inputs look good across browsers */
+input[type=range] {
+  -webkit-appearance: none; 
+  background: transparent; 
+}
+
+input[type=range]:focus {
+  outline: none;
+}
